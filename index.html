@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EQ Academy 3.0</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<style>
+body{font-family:Segoe UI,sans-serif;background:#f8fafc}
+html{scroll-behavior:smooth}
+.navbar{background:#2563eb}
+.hero{background:linear-gradient(135deg,#2563eb,#60a5fa);color:#fff;padding:120px 0}
+.hero img{max-width:380px}
+.section-title{font-weight:700;text-align:center;margin-bottom:40px}
+.cardx{background:#fff;border-radius:20px;padding:25px;box-shadow:0 10px 25px rgba(0,0,0,.08);height:100%;transition:.3s}
+.cardx:hover{transform:translateY(-8px)}
+.stats h2{color:#2563eb;font-weight:700}
+.gallery img{height:300px;width:100%;object-fit:cover;border-radius:20px}
+.price{font-size:2rem;font-weight:700;color:#2563eb}
+footer{background:#1e3a8a;color:#fff}
+.wa{position:fixed;right:20px;bottom:20px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;justify-content:center;align-items:center;color:white;text-decoration:none;font-size:28px}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">EQ Academy</a>
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+<li class="nav-item"><a class="nav-link" href="#paket">Paket</a></li>
+<li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+<li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+</ul>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-6">
+<h1 class="display-4 fw-bold">Learn English ❤️ Love Quran</h1>
+<p class="lead">Bimbingan belajar modern untuk anak usia 4–12 tahun.</p>
+<a href="#daftar" class="btn btn-warning btn-lg">Daftar Sekarang</a>
+</div>
+<div class="col-lg-6 text-center">
+<img src="logo eq academy.jpeg" class="img-fluid rounded-circle shadow">
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-5 stats">
+<div class="container text-center">
+<div class="row">
+<div class="col-md-4"><h2>100+</h2><p>Siswa Belajar</p></div>
+<div class="col-md-4"><h2>3</h2><p>Program Unggulan</p></div>
+<div class="col-md-4"><h2>95%</h2><p>Kepuasan Orang Tua</p></div>
+</div>
+</div>
+</section>
+
+<section id="program" class="py-5">
+<div class="container">
+<h2 class="section-title">Program Kami</h2>
+<div class="row g-4">
+<div class="col-md-4"><div class="cardx text-center"><h4>📚 English Class</h4><p>Belajar Bahasa Inggris menyenangkan.</p></div></div>
+<div class="col-md-4"><div class="cardx text-center"><h4>📖 Quran Class</h4><p>Membaca dan menghafal Al-Quran.</p></div></div>
+<div class="col-md-4"><div class="cardx text-center"><h4>🌟 Character Building</h4><p>Membangun karakter Islami.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="paket" class="py-5 bg-light">
+<div class="container">
+<h2 class="section-title">Pilihan Paket</h2>
+<div class="row g-4">
+<div class="col-md-3"><div class="cardx text-center"><h5>Online</h5><div class="price">35K</div><p>Per Pertemuan</p></div></div>
+<div class="col-md-3"><div class="cardx text-center"><h5>Online Bulanan</h5><div class="price">120K</div><p>1 Bulan</p></div></div>
+<div class="col-md-3"><div class="cardx text-center"><h5>Study At Home</h5><div class="price">40K</div><p>Per Pertemuan</p></div></div>
+<div class="col-md-3"><div class="cardx text-center"><h5>Study At Home Bulanan</h5><div class="price">125K</div><p>1 Bulan</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="galeri" class="py-5">
+<div class="container">
+<h2 class="section-title">Galeri Kegiatan</h2>
+<div class="row g-4 gallery">
+<div class="col-md-4"><img src="foto web.jpeg"></div>
+<div class="col-md-4"><img src="foto web 2.jpeg"></div>
+<div class="col-md-4"><img src="foto web 3.jpeg"></div>
+</div>
+</div>
+</section>
+
+<section class="py-5 bg-light">
+<div class="container">
+<h2 class="section-title">Testimoni</h2>
+<div class="row g-4">
+<div class="col-md-4"><div class="cardx">⭐⭐⭐⭐⭐<br>Anak saya semakin semangat belajar.</div></div>
+<div class="col-md-4"><div class="cardx">⭐⭐⭐⭐⭐<br>Metode belajar menyenangkan.</div></div>
+<div class="col-md-4"><div class="cardx">⭐⭐⭐⭐⭐<br>Kemampuan mengaji meningkat.</div></div>
+</div>
+</div>
+</section>
+
+<section id="daftar" class="py-5">
+<div class="container">
+<h2 class="section-title">Form Pendaftaran</h2>
+<form id="formDaftar">
+<input id="nama" class="form-control mb-3" placeholder="Nama Anak" required>
+<input id="ortu" class="form-control mb-3" placeholder="Nama Orang Tua" required>
+<input id="waortu" class="form-control mb-3" placeholder="Nomor WhatsApp" required>
+<button class="btn btn-primary">Kirim ke WhatsApp</button>
+</form>
+</div>
+</section>
+
+<section id="kontak" class="py-5 bg-white">
+<div class="container">
+<h2 class="section-title">Hubungi Kami</h2>
+<div class="row g-4">
+<div class="col-md-4"><div class="cardx text-center"><h4>WhatsApp</h4><p>083165672703</p></div></div>
+<div class="col-md-4"><div class="cardx text-center"><h4>Instagram</h4><p>@eq.academy21</p></div></div>
+<div class="col-md-4"><div class="cardx text-center"><h4>Alamat</h4><p>Jl. Manisi No. 7 RT 01 RW 02 Pasir Biru, Cibiru, Bandung</p></div></div>
+</div>
+</div>
+</section>
+
+<footer class="text-center p-4">
+© 2026 EQ Academy
+</footer>
+
+<a class="wa" href="https://wa.me/6283165672703"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+document.getElementById('formDaftar').addEventListener('submit',function(e){
+e.preventDefault();
+let pesan=`Pendaftaran EQ Academy%0ANama Anak: ${nama.value}%0AOrang Tua: ${ortu.value}%0AWhatsApp: ${waortu.value}`;
+window.open('https://wa.me/6283165672703?text='+pesan,'_blank');
+});
+</script>
+</body>
+</html>
